@@ -1,0 +1,6 @@
+.env
+__pycache__/
+*.pyc
+usage_counter.json
+.streamlit/secrets.toml
+.claude/settings.local.json

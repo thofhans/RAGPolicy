@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "perizinan-jabar": {
+      "command": "C:\\Python314\\python.exe",
+      "args": ["mcp_server.py"],
+      "cwd": "C:\\Users\\THINKPAD\\Downloads\\claude code"
+    }
+  }
+}

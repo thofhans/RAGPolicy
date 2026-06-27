@@ -1,0 +1,7 @@
+requests
+beautifulsoup4
+chromadb
+sentence-transformers
+streamlit
+anthropic
+pypdf
